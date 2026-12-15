@@ -1,0 +1,14 @@
+{
+    "rewrites": [
+        {
+            "source": "/api/:path*",
+            "destination": "https://cinesenai-api-lucas.azurewebsites.net/"
+        },
+        {
+            "source": "/(.*)",
+            "destination": "/index.html"
+        }
+    ]
+}
+
+ 
