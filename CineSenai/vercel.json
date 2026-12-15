@@ -2,7 +2,8 @@
     "rewrites": [
         {
             "source": "/api/:path*",
-            "destination": "https://cinesenai-api-lucas.azurewebsites.net/"
+            "destination": "https://cinesenai-api-lucas.azurewebsites.net/api/:path*"
+
         },
         {
             "source": "/(.*)",
