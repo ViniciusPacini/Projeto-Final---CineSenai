@@ -2,7 +2,7 @@
     "rewrites": [
         {
             "source": "/api/:path*",
-            "destination": "https://api-alex-azdhbvbmccg6hhgb.chilecentral-01.azurewebsites.net"
+            "destination": "https://api-alex-azdhbvbmccg6hhgb.chilecentral-01.azurewebsites.net/api/:path"
 
         },
         {
